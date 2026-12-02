@@ -1,0 +1,22 @@
+{
+  "model_type": "single",
+  "architecture": "deeplabv3",
+  "organ": "liver",
+  "checkpoint_epoch": 1,
+  "completed_epochs": 1,
+  "image_size": [
+    512,
+    640
+  ],
+  "evaluations": {
+    "train": {
+      "iou": 0.8174578630487919,
+      "f1": 0.8853119276087444,
+      "precision": 0.835832146328377,
+      "recall": 0.9574253313841484,
+      "specificity": 0.9393560287832734,
+      "loss": 0.09388785319368835,
+      "samples": 603
+    }
+  }
+}

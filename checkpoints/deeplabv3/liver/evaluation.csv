@@ -1,0 +1,2 @@
+model_type,architecture,organ,split,checkpoint_epoch,completed_epochs,loss,iou,f1,precision,recall,specificity
+single,deeplabv3,liver,train,1,1,0.09388785319368835,0.8174578630487919,0.8853119276087444,0.835832146328377,0.9574253313841484,0.9393560287832734

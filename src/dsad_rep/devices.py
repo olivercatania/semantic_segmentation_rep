@@ -56,17 +56,25 @@ def select_device(requested="auto"):
 
 
 def autocast_context(device):
-    # Full precision is the portable default for CPU, MPS, and other backends.
-    if device.type in ("cuda", "xpu"):
-        return torch.autocast(device_type=device.type, dtype=torch.float16)
+    if device.type == "cuda":
+        return torch.autocast(
+            device_type="cuda",
+            dtype=torch.bfloat16
+        )
+
+    if device.type == "xpu":
+        return torch.autocast(
+            device_type="xpu",
+            dtype=torch.float16
+        )
+
     return nullcontext()
 
 
 def make_scaler(device):
-    if device.type in ("cuda", "xpu"):
+    if device.type == "xpu":
         return torch.amp.GradScaler(device.type)
     return None
-
 
 def pin_memory(device):
     return device.type in ("cuda", "xpu")

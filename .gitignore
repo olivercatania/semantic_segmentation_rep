@@ -5,7 +5,9 @@ build/
 dist/
 wheels/
 *.egg-info
-/checkpoints/
+*.pt
+backups/
+*.zip
 
 # Virtual environments
 .venv

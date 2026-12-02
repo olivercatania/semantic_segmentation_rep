@@ -148,6 +148,11 @@ def train_multi_one_epoch(model, loader, optimizer, class_weights, device, scale
                 ignore_index=-1,
             )
 
+        if not torch.isfinite(loss).item():
+            raise RuntimeError(
+                "Non-finite training loss detected. Stopping training."
+            )
+
         if scaler is not None and scaler.is_enabled():
             scaler.scale(loss).backward()
             scaler.step(optimizer)

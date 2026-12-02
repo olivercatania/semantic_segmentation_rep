@@ -1,0 +1,9 @@
+{
+  "architecture": "deeplabv3",
+  "organ": "spleen",
+  "epochs": 100,
+  "batch_size": 2,
+  "height": 512,
+  "width": 640,
+  "num_workers": 0
+}

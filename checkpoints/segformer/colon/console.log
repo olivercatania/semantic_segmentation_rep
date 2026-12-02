@@ -1,0 +1,117 @@
+
+=== START: {'architecture': 'segformer', 'organ': 'colon', 'epochs': 100, 'batch_size': 2, 'height': 512, 'width': 640, 'num_workers': 0} ===
+Device: cuda
+Organ: colon
+Architecture: segformer
+Class weights: tensor([0.5622, 4.5179], device='cuda:0')
+Epoch 1/100 | Train loss: 0.2293 | Val loss: 0.1667 | Val IoU: 0.5854 | Val F1: 0.7124
+Saved new best checkpoint
+Epoch 2/100 | Train loss: 0.1277 | Val loss: 0.1998 | Val IoU: 0.5969 | Val F1: 0.7164
+Saved new best checkpoint
+Epoch 3/100 | Train loss: 0.0933 | Val loss: 0.1788 | Val IoU: 0.6778 | Val F1: 0.7919
+Saved new best checkpoint
+Epoch 4/100 | Train loss: 0.0778 | Val loss: 0.1602 | Val IoU: 0.6646 | Val F1: 0.7743
+Epoch 5/100 | Train loss: 0.0952 | Val loss: 0.1342 | Val IoU: 0.6495 | Val F1: 0.7688
+Epoch 6/100 | Train loss: 0.0653 | Val loss: 0.1404 | Val IoU: 0.6972 | Val F1: 0.8070
+Saved new best checkpoint
+Epoch 7/100 | Train loss: 0.0512 | Val loss: 0.3248 | Val IoU: 0.5073 | Val F1: 0.6423
+Epoch 8/100 | Train loss: 0.0788 | Val loss: 0.1735 | Val IoU: 0.6281 | Val F1: 0.7475
+Epoch 9/100 | Train loss: 0.0797 | Val loss: 0.1621 | Val IoU: 0.6601 | Val F1: 0.7710
+Epoch 10/100 | Train loss: 0.0787 | Val loss: 0.1786 | Val IoU: 0.7098 | Val F1: 0.8135
+Saved new best checkpoint
+Epoch 11/100 | Train loss: 0.0502 | Val loss: 0.1915 | Val IoU: 0.7010 | Val F1: 0.8105
+Epoch 12/100 | Train loss: 0.0460 | Val loss: 0.1481 | Val IoU: 0.6394 | Val F1: 0.7575
+Epoch 13/100 | Train loss: 0.0421 | Val loss: 0.2016 | Val IoU: 0.6823 | Val F1: 0.7919
+Epoch 14/100 | Train loss: 0.0358 | Val loss: 0.2086 | Val IoU: 0.7184 | Val F1: 0.8224
+Saved new best checkpoint
+Epoch 15/100 | Train loss: 0.0360 | Val loss: 0.2261 | Val IoU: 0.7088 | Val F1: 0.8133
+Epoch 16/100 | Train loss: 0.0345 | Val loss: 0.2270 | Val IoU: 0.7281 | Val F1: 0.8298
+Saved new best checkpoint
+Epoch 17/100 | Train loss: 0.0600 | Val loss: 0.2678 | Val IoU: 0.5816 | Val F1: 0.7077
+Epoch 18/100 | Train loss: 0.0589 | Val loss: 0.2221 | Val IoU: 0.7511 | Val F1: 0.8470
+Saved new best checkpoint
+Epoch 19/100 | Train loss: 0.0383 | Val loss: 0.1902 | Val IoU: 0.6650 | Val F1: 0.7778
+Epoch 20/100 | Train loss: 0.0382 | Val loss: 0.2275 | Val IoU: 0.7300 | Val F1: 0.8304
+Epoch 21/100 | Train loss: 0.0317 | Val loss: 0.2359 | Val IoU: 0.7128 | Val F1: 0.8151
+Epoch 22/100 | Train loss: 0.0287 | Val loss: 0.2813 | Val IoU: 0.7257 | Val F1: 0.8250
+Epoch 23/100 | Train loss: 0.0474 | Val loss: 0.1537 | Val IoU: 0.6654 | Val F1: 0.7822
+Epoch 24/100 | Train loss: 0.0379 | Val loss: 0.1974 | Val IoU: 0.7111 | Val F1: 0.8137
+Epoch 25/100 | Train loss: 0.0298 | Val loss: 0.2876 | Val IoU: 0.6545 | Val F1: 0.7640
+Epoch 26/100 | Train loss: 0.0481 | Val loss: 0.1816 | Val IoU: 0.7075 | Val F1: 0.8108
+Epoch 27/100 | Train loss: 0.0350 | Val loss: 0.2011 | Val IoU: 0.7452 | Val F1: 0.8410
+Epoch 28/100 | Train loss: 0.0285 | Val loss: 0.2265 | Val IoU: 0.7294 | Val F1: 0.8318
+Epoch 29/100 | Train loss: 0.0277 | Val loss: 0.2516 | Val IoU: 0.7407 | Val F1: 0.8392
+Epoch 30/100 | Train loss: 0.0541 | Val loss: 0.2369 | Val IoU: 0.7191 | Val F1: 0.8248
+Epoch 31/100 | Train loss: 0.0304 | Val loss: 0.2181 | Val IoU: 0.7213 | Val F1: 0.8252
+Epoch 32/100 | Train loss: 0.0263 | Val loss: 0.2026 | Val IoU: 0.7191 | Val F1: 0.8240
+Epoch 33/100 | Train loss: 0.0271 | Val loss: 0.2212 | Val IoU: 0.7116 | Val F1: 0.8173
+Epoch 34/100 | Train loss: 0.0293 | Val loss: 0.2325 | Val IoU: 0.7416 | Val F1: 0.8369
+Epoch 35/100 | Train loss: 0.0307 | Val loss: 0.2315 | Val IoU: 0.6646 | Val F1: 0.7761
+Epoch 36/100 | Train loss: 0.0476 | Val loss: 0.2102 | Val IoU: 0.7409 | Val F1: 0.8392
+Epoch 37/100 | Train loss: 0.0325 | Val loss: 0.2358 | Val IoU: 0.6892 | Val F1: 0.7998
+Epoch 38/100 | Train loss: 0.0379 | Val loss: 0.2893 | Val IoU: 0.7248 | Val F1: 0.8261
+Epoch 39/100 | Train loss: 0.0264 | Val loss: 0.2528 | Val IoU: 0.7370 | Val F1: 0.8355
+Epoch 40/100 | Train loss: 0.0238 | Val loss: 0.2709 | Val IoU: 0.7405 | Val F1: 0.8377
+Epoch 41/100 | Train loss: 0.0234 | Val loss: 0.1959 | Val IoU: 0.6666 | Val F1: 0.7802
+Epoch 42/100 | Train loss: 0.0245 | Val loss: 0.2699 | Val IoU: 0.7315 | Val F1: 0.8317
+Epoch 43/100 | Train loss: 0.0262 | Val loss: 0.2892 | Val IoU: 0.7213 | Val F1: 0.8237
+Epoch 44/100 | Train loss: 0.0307 | Val loss: 0.2962 | Val IoU: 0.7304 | Val F1: 0.8323
+Epoch 45/100 | Train loss: 0.0238 | Val loss: 0.3141 | Val IoU: 0.7288 | Val F1: 0.8307
+Epoch 46/100 | Train loss: 0.0215 | Val loss: 0.3454 | Val IoU: 0.7397 | Val F1: 0.8383
+Epoch 47/100 | Train loss: 0.0204 | Val loss: 0.3727 | Val IoU: 0.7443 | Val F1: 0.8405
+Epoch 48/100 | Train loss: 0.0259 | Val loss: 0.2261 | Val IoU: 0.7263 | Val F1: 0.8290
+Epoch 49/100 | Train loss: 0.0629 | Val loss: 0.2199 | Val IoU: 0.7102 | Val F1: 0.8153
+Epoch 50/100 | Train loss: 0.0311 | Val loss: 0.2174 | Val IoU: 0.7065 | Val F1: 0.8101
+Epoch 51/100 | Train loss: 0.0243 | Val loss: 0.2803 | Val IoU: 0.7361 | Val F1: 0.8327
+Epoch 52/100 | Train loss: 0.0213 | Val loss: 0.2820 | Val IoU: 0.7262 | Val F1: 0.8278
+Epoch 53/100 | Train loss: 0.0203 | Val loss: 0.3725 | Val IoU: 0.7349 | Val F1: 0.8320
+Epoch 54/100 | Train loss: 0.0220 | Val loss: 0.2600 | Val IoU: 0.7143 | Val F1: 0.8164
+Epoch 55/100 | Train loss: 0.0227 | Val loss: 0.3134 | Val IoU: 0.7487 | Val F1: 0.8425
+Epoch 56/100 | Train loss: 0.0196 | Val loss: 0.3972 | Val IoU: 0.7341 | Val F1: 0.8335
+Epoch 57/100 | Train loss: 0.0198 | Val loss: 0.2372 | Val IoU: 0.7219 | Val F1: 0.8259
+Epoch 58/100 | Train loss: 0.0198 | Val loss: 0.3192 | Val IoU: 0.7474 | Val F1: 0.8413
+Epoch 59/100 | Train loss: 0.0197 | Val loss: 0.3176 | Val IoU: 0.7374 | Val F1: 0.8349
+Epoch 60/100 | Train loss: 0.0216 | Val loss: 0.2782 | Val IoU: 0.7311 | Val F1: 0.8319
+Epoch 61/100 | Train loss: 0.0282 | Val loss: 0.2604 | Val IoU: 0.6753 | Val F1: 0.7868
+Epoch 62/100 | Train loss: 0.0245 | Val loss: 0.2202 | Val IoU: 0.7209 | Val F1: 0.8262
+Epoch 63/100 | Train loss: 0.0210 | Val loss: 0.3706 | Val IoU: 0.7272 | Val F1: 0.8283
+Epoch 64/100 | Train loss: 0.0230 | Val loss: 0.2981 | Val IoU: 0.7181 | Val F1: 0.8184
+Epoch 65/100 | Train loss: 0.0192 | Val loss: 0.2665 | Val IoU: 0.7451 | Val F1: 0.8394
+Epoch 66/100 | Train loss: 0.0180 | Val loss: 0.2863 | Val IoU: 0.7498 | Val F1: 0.8430
+Epoch 67/100 | Train loss: 0.0187 | Val loss: 0.2901 | Val IoU: 0.7442 | Val F1: 0.8404
+Epoch 68/100 | Train loss: 0.0183 | Val loss: 0.3003 | Val IoU: 0.7482 | Val F1: 0.8432
+Epoch 69/100 | Train loss: 0.0231 | Val loss: 0.2217 | Val IoU: 0.6814 | Val F1: 0.7903
+Epoch 70/100 | Train loss: 0.0238 | Val loss: 0.2902 | Val IoU: 0.7313 | Val F1: 0.8294
+Epoch 71/100 | Train loss: 0.0183 | Val loss: 0.3363 | Val IoU: 0.7420 | Val F1: 0.8381
+Epoch 72/100 | Train loss: 0.0170 | Val loss: 0.3000 | Val IoU: 0.7452 | Val F1: 0.8412
+Epoch 73/100 | Train loss: 0.0161 | Val loss: 0.3370 | Val IoU: 0.7442 | Val F1: 0.8409
+Epoch 74/100 | Train loss: 0.0162 | Val loss: 0.4593 | Val IoU: 0.7294 | Val F1: 0.8279
+Epoch 75/100 | Train loss: 0.0181 | Val loss: 0.2379 | Val IoU: 0.7398 | Val F1: 0.8371
+Epoch 76/100 | Train loss: 0.0187 | Val loss: 0.3772 | Val IoU: 0.7551 | Val F1: 0.8495
+Saved new best checkpoint
+Epoch 77/100 | Train loss: 0.0171 | Val loss: 0.4288 | Val IoU: 0.7101 | Val F1: 0.8142
+Epoch 78/100 | Train loss: 0.0174 | Val loss: 0.4506 | Val IoU: 0.7383 | Val F1: 0.8345
+Epoch 79/100 | Train loss: 0.0268 | Val loss: 0.2975 | Val IoU: 0.6903 | Val F1: 0.7991
+Epoch 80/100 | Train loss: 0.0201 | Val loss: 0.3104 | Val IoU: 0.7291 | Val F1: 0.8289
+Epoch 81/100 | Train loss: 0.0171 | Val loss: 0.3432 | Val IoU: 0.7032 | Val F1: 0.8088
+Epoch 82/100 | Train loss: 0.0167 | Val loss: 0.3806 | Val IoU: 0.7399 | Val F1: 0.8371
+Epoch 83/100 | Train loss: 0.0153 | Val loss: 0.3932 | Val IoU: 0.7456 | Val F1: 0.8412
+Epoch 84/100 | Train loss: 0.0149 | Val loss: 0.3570 | Val IoU: 0.7506 | Val F1: 0.8448
+Epoch 85/100 | Train loss: 0.0179 | Val loss: 0.3619 | Val IoU: 0.6799 | Val F1: 0.7839
+Epoch 86/100 | Train loss: 0.0184 | Val loss: 0.4299 | Val IoU: 0.7202 | Val F1: 0.8160
+Epoch 87/100 | Train loss: 0.0154 | Val loss: 0.4077 | Val IoU: 0.7303 | Val F1: 0.8272
+Epoch 88/100 | Train loss: 0.0147 | Val loss: 0.4716 | Val IoU: 0.7382 | Val F1: 0.8330
+Epoch 89/100 | Train loss: 0.0161 | Val loss: 0.4067 | Val IoU: 0.6969 | Val F1: 0.8011
+Epoch 90/100 | Train loss: 0.0214 | Val loss: 0.3893 | Val IoU: 0.6882 | Val F1: 0.7934
+Epoch 91/100 | Train loss: 0.0164 | Val loss: 0.4479 | Val IoU: 0.7154 | Val F1: 0.8141
+Epoch 92/100 | Train loss: 0.0151 | Val loss: 0.4157 | Val IoU: 0.7232 | Val F1: 0.8199
+Epoch 93/100 | Train loss: 0.0143 | Val loss: 0.4628 | Val IoU: 0.7223 | Val F1: 0.8195
+Epoch 94/100 | Train loss: 0.0149 | Val loss: 0.4335 | Val IoU: 0.7265 | Val F1: 0.8241
+Epoch 95/100 | Train loss: 0.0141 | Val loss: 0.4724 | Val IoU: 0.7295 | Val F1: 0.8265
+Epoch 96/100 | Train loss: 0.0138 | Val loss: 0.4524 | Val IoU: 0.7305 | Val F1: 0.8265
+Epoch 97/100 | Train loss: 0.0146 | Val loss: 0.3150 | Val IoU: 0.7046 | Val F1: 0.8052
+Epoch 98/100 | Train loss: 0.0150 | Val loss: 0.4694 | Val IoU: 0.7257 | Val F1: 0.8231
+Epoch 99/100 | Train loss: 0.0140 | Val loss: 0.4021 | Val IoU: 0.7062 | Val F1: 0.8077
+Epoch 100/100 | Train loss: 0.0137 | Val loss: 0.4922 | Val IoU: 0.7356 | Val F1: 0.8310
+Training complete
+Best validation F1: 0.8494902288686557
