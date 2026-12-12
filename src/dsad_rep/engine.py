@@ -44,7 +44,7 @@ def train_one_epoch(model, loader, optimizer, criterion, device, scaler=None):
         total_loss += loss.item() * batch_size
         total_images += batch_size
 
-        progress.set_postfix(loss=f"{loss.item():.4f}")
+        progress.set_postfix(loss=f"{loss.item():.4f}", refresh=False)
 
     if total_images == 0:
         raise ValueError("Training loader has no batches; reduce --batch-size.")
